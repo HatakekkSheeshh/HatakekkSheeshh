@@ -23,14 +23,15 @@
 </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+
+<!-- <h3 align="left">Languages and Tools:</h3>
 
 <h4 align="left">🐍 Programming Languages</h4>
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a><a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> 
-</p>
+</p> -->
 
-<h4 align="left">🧠 Machine Learning & Data Science (ML/DL)</h4>
+<!-- <h4 align="left">🧠 Machine Learning & Data Science (ML/DL)</h4>
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> 
 <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a> 
@@ -41,9 +42,9 @@
 <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
 <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> 
 <a href="https://developer.mozilla.org/en-US/docs/Web/seaborn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=seaborn" alt="seaborn" width="40" height="40"/> </a>
-</p>
+</p> -->
 
-<h4 align="left">🌐 Web Development</h4>
+<!-- <h4 align="left">🌐 Web Development</h4>
 <h5 align="left">Frontend & Frameworks</h5>
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> 
@@ -69,40 +70,40 @@
 <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> 
 <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/> </a> 
 <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> 
-</p> 
+</p>  -->
 
-### An experienced developer
+<!-- ### An experienced developer -->
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=HatakekkSheeshh" alt="HatakekkSheeshh" /></a> </p> -->
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=HatakekkSheeshh&show_icons=true&locale=en&layout=compact" alt="HatakekkSheeshh" /></p>
+<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=HatakekkSheeshh&show_icons=true&locale=en&layout=compact" alt="HatakekkSheeshh" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=HatakekkSheeshh&show_icons=true&locale=en" alt="HatakekkSheeshh" /></p> 
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=HatakekkSheeshh&" alt="HatakekkSheeshh" /></p> 
 
-<div align="center">
+<div align="center"> -->
   
   <!-- Contribution Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HatakekkSheeshh&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="GitHub Activity Graph"/>
+<!--  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HatakekkSheeshh&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" alt="GitHub Activity Graph"/>
   
 </div>
 
 <!-- Featured Projects -->
-# 🌟 Featured Projects
+<!-- # 🌟 Featured Projects -->
 
-### 🤖 Deep Learning 
-<div align="center">
+<!-- ### 🤖 Deep Learning --> 
+<!-- <div align="center">
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
 | **[CSE_course_RAG](https://github.com/HatakekkSheeshh/CSE_course_RAG)** | Retrieval-Augmented Generation pipeline for course materials: document conversion & OCR → chunking & embeddings → FAISS indices → FastAPI backend + React/Vite chat UI for question answering over course documents. | `Python` `FAISS` `sentence-transformers` `FastAPI` `React` `Docker` |
 | **[receipt-recognition](https://github.com/HatakekkSheeshh/receipt-recognition)** | Bill/receipt OCR system combining YOLOv8 detection, a primary OCR model and PaddleOCR for cross-checking, plus a PySide6 GUI for visualization, export and analysis. | `Python` `YOLOv8` `PaddleOCR` `PySide6` `OCR` |
 
-</div>
+</div> -->
 
-### 🌐 Web Development
-<div align="center">
+<!-- ### 🌐 Web Development -->
+<!-- <div align="center">
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
@@ -110,10 +111,10 @@
 | **[WeApRous](https://github.com/HatakekkSheeshh/WeApRous)** | Chat application framework and frontend (React + Vite). Supports session-based login, peer registration/tracker, P2P (WebPeer) connections, channel/direct messaging and theming. | `React` `TypeScript` `Vite` `P2P` |
 | **[lms-db](https://github.com/HatakekkSheeshh/lms-db)** | Frontend and integration for a Learning Management System; includes React/TypeScript frontend and instructions for Flask backend + Azure SQL, with Docker support. | `React` `TypeScript` `Flask` `Python` `Azure SQL` `Docker` |
 
-</div>
+</div> -->
 
-### 🎮 Game 
-<div align="center">
+<!-- ### 🎮 Game --> 
+<!-- <div align="center">
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
@@ -121,10 +122,10 @@
 | **[platformer-assignment (Piggo's Quest)](https://github.com/HatakekkSheeshh/platformer-assignment)** | Pirate-themed 2D platformer built with Godot 4.5. Features platforming mechanics, combat, treasure collection and multiple levels. | `Godot` `GDScript` |
 | **[WC_2022](https://github.com/HatakekkSheeshh/WC_2022)** | 2D top-down football (soccer) game made with Godot 4.5. | `Godot` `GDScript` |
 
-</div>
+</div> -->
 
-### 📚 Academic Projects
-<div align="center">
+<!-- ### 📚 Academic Projects -->
+<!-- <div align="center">
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
@@ -135,7 +136,7 @@
 | **[Convolution-Operation](https://github.com/HatakekkSheeshh/Convolution-Operation)** | Implementation of convolution operation (used in CNN) in assembly / MIPS. | `Assembly` `MIPS` `Computer Architecture` |
 | **[OS-assignment](https://github.com/HatakekkSheeshh/OS-assignment)** | Simple OS simulation: virtual hardware, process scheduling with time slices, multi-CPU support, syscall extension points and build/run instructions. | `C` `OS` `Simulation` |
 | **[MM241-Assignment](https://github.com/HatakekkSheeshh/MM241-Assignment)** | Mathematical Modelling (Fall 2024) — Cutting Stock Problem assignment with heuristic algorithms, branch-and-bound, and reinforcement learning experiments; includes multiple student submissions and demos. | `Python` `Optimization` `RL` |
-</div>
+</div> -->
 
 
 <!-- <div align="left">
